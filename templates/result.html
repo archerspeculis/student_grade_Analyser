@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Result</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #74ebd5, #acb6e5);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background: #fff;
+            padding: 30px 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            width: 350px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 25px;
+        }
+
+        p {
+            font-size: 16px;
+            color: #444;
+            margin: 10px 0;
+            padding: 8px 12px;
+            background: #f7f9fc;
+            border-radius: 8px;
+            transition: background 0.3s ease;
+        }
+
+        p:hover {
+            background: #e3f2fd;
+        }
+
+        b {
+            color: #222;
+        }
+
+        .back-btn {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            padding: 10px;
+            background: #4facfe;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #00c6ff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <h2>Student Result</h2>
+
+        <p><b>Name:</b> {{ name }}</p>
+        <p><b>USN:</b> {{ usn }}</p>
+        <p><b>Marks:</b> {{ marks }}</p>
+        <p><b>Average:</b> {{ average }}</p>
+        <p><b>Grade:</b> {{ grade }}</p>
+
+        <a href="/" class="back-btn">Go Back</a>
+    </div>
+
+</body>
+</html>
